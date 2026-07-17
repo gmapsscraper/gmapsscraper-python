@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "gmapsscraper"
+name = "gmapsscraper-sdk"
 version = "0.1.0"
 description = "Official Python SDK for the gmapsscraper.io API — scrape Google Maps business data: names, emails, phones, websites, ratings, reviews."
 readme = "README.md"

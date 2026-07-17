@@ -1,8 +1,8 @@
 # gmapsscraper
 
-[![PyPI version](https://img.shields.io/pypi/v/gmapsscraper.svg)](https://pypi.org/project/gmapsscraper/)
-[![Python versions](https://img.shields.io/pypi/pyversions/gmapsscraper.svg)](https://pypi.org/project/gmapsscraper/)
-[![license](https://img.shields.io/pypi/l/gmapsscraper.svg)](./LICENSE)
+[![PyPI version](https://img.shields.io/pypi/v/gmapsscraper-sdk.svg)](https://pypi.org/project/gmapsscraper-sdk/)
+[![Python versions](https://img.shields.io/pypi/pyversions/gmapsscraper-sdk.svg)](https://pypi.org/project/gmapsscraper-sdk/)
+[![license](https://img.shields.io/pypi/l/gmapsscraper-sdk.svg)](./LICENSE)
 
 Official Python SDK for the [gmapsscraper.io](https://gmapsscraper.io) API — a **Google Maps scraper** for lead generation. Extract business names, addresses, phone numbers, **emails**, websites, ratings, review counts, categories and coordinates from Google Maps in a few lines of Python.
 
@@ -14,8 +14,10 @@ Official Python SDK for the [gmapsscraper.io](https://gmapsscraper.io) API — a
 ## Install
 
 ```bash
-pip install gmapsscraper
+pip install gmapsscraper-sdk
 ```
+
+The import name is simply `gmapsscraper`:
 
 Get a free API key (10 credits = 5 searches, no credit card) at **[gmapsscraper.io/dashboard](https://gmapsscraper.io/dashboard)**.
 
