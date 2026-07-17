@@ -134,8 +134,17 @@ class ClientTest(unittest.TestCase):
                 return 200, csv_text
             return 200, json.dumps({"id": "job_9", "status": "complete"})
 
-        client = GMapsScraper("key_123", http=http)
+        bodies = []
+
+        def recording_http(method, url, headers, body):
+            if body is not None:
+                bodies.append(json.loads(body))
+            return http(method, url, headers, body)
+
+        client = GMapsScraper("key_123", http=recording_http)
         records = client.scrape(["pizza in NYC"], poll_interval=0.001, email=True)
+        # Client-side polling options must never leak into the API request body
+        self.assertEqual(bodies, [{"email": True, "keywords": ["pizza in NYC"]}])
         self.assertEqual(len(records), 2)
         self.assertEqual(records[0]["title"], 'Joe\'s "Best" Pizza, Inc')
         self.assertEqual(records[0]["email"], "joe@example.com")
